@@ -11,6 +11,14 @@
 ## 界面预览
 
 <p align="center">
+  <img src="docs/images/desktop.png" alt="BiuBiu Notch 在 Mac 桌面上的效果" width="900">
+</p>
+
+> 桌面效果图使用合成壁纸与演示数据，不是真实屏幕截图。
+
+收起态：
+
+<p align="center">
   <img src="docs/images/collapsed.png" alt="BiuBiu Notch 收起态" width="380">
 </p>
 
