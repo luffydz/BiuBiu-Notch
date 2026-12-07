@@ -8,6 +8,32 @@
 鼠标移上去，它会用约 0.5 秒的平滑动画（easeOut，不回弹）生长成 460×350 的大卡片，上沿与屏幕顶边齐平，
 刘海被包在卡片内部；鼠标移开 0.45 秒后收回。收起时窗口让鼠标事件穿透，不会挡住菜单栏。
 
+## 界面预览
+
+<p align="center">
+  <img src="docs/images/collapsed.png" alt="BiuBiu Notch 收起态" width="380">
+</p>
+
+### 音乐页
+
+<p align="center">
+  <img src="docs/images/music.png" alt="BiuBiu Notch 音乐页" width="720">
+</p>
+
+### 任务页
+
+<p align="center">
+  <img src="docs/images/tasks.png" alt="BiuBiu Notch 任务页" width="720">
+</p>
+
+### 剪贴板页
+
+<p align="center">
+  <img src="docs/images/clipboard.png" alt="BiuBiu Notch 剪贴板页" width="720">
+</p>
+
+> 截图使用演示数据，不包含真实歌曲或剪贴板内容。
+
 ## 安装
 
 ### 从 GitHub Release 下载
