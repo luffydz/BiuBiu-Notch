@@ -2,6 +2,8 @@
 
 一个常驻 MacBook 刘海的挂件：鼠标移到刘海上自动展开，移开自动收起。默认是音乐页（正在播放、歌词、播放控制），双指左右滑动切换任务 / 音乐 / 剪贴板。
 
+免费开源，代码在 https://github.com/luffydz/BiuBiu-Notch
+
 收起时是一小块纯黑的“加宽刘海”：比物理刘海每侧宽 8pt，顶部与屏幕边缘相接处
 做成向外扩张的圆角，看起来像刘海自然延伸出来的一块。
 
@@ -185,3 +187,7 @@ App 是菜单栏工具，不显示 Dock 图标。启动后请看屏幕右上角�
 **https://github.com/luffydz/BiuBiu-Notch/releases/latest**
 
 也可以把 DMG 文件直接发给对方。对方首次打开仍会经过 macOS 的 Gatekeeper 拦截，按上面的“首次打开被拦截怎么办”处理即可。想彻底免掉这些提示，需要 Apple 开发者账号做 Developer ID 签名 + 公证。
+
+## 许可证
+
+MIT 许可，免费使用、修改、分发（含商用），保留版权声明即可。详见 [LICENSE](LICENSE)。
